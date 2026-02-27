@@ -4,7 +4,7 @@ import ProductsPage from './pages/ProductsPage';
 import ServicesPage from './pages/ServicesPage';
 import VitalInfoPage from './pages/VitalInfoPage';
 import ContactPage from './pages/ContactPage';
-import VanguardPage from './pages/VanguardPage'; // Si quieres incluir la página de Vanguard
+import AboutPage from './pages/AboutPage';
 
 function App() {
   return (
@@ -14,7 +14,7 @@ function App() {
       <Route path="/services" element={<ServicesPage />} />
       <Route path="/vital-info" element={<VitalInfoPage />} />
       <Route path="/contact" element={<ContactPage />} />
-      <Route path="/vanguard" element={<VanguardPage />} /> {/* Opcional */}
+      <Route path="/about" element={<AboutPage />} />
     </Routes>
   );
 }

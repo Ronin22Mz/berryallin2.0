@@ -178,6 +178,87 @@ function WelcomePage() {
         </div>
       </section>
 
+      {/* Qué hacemos */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <motion.h2
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeInUp}
+            className="text-4xl md:text-5xl font-bold text-center mb-6 text-purple-800"
+          >
+            Qué hacemos
+          </motion.h2>
+          <motion.p
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeInUp}
+            className="text-xl text-gray-700 text-center max-w-4xl mx-auto leading-relaxed mb-16"
+          >
+            Cultivamos, cosechamos, procesamos, empacamos y distribuimos suplementos de arándanos 100% naturales,
+            según las necesidades de nuestros clientes globales.
+          </motion.p>
+
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            className="grid grid-cols-1 md:grid-cols-3 gap-8"
+          >
+            {/* Tarjeta Internacional */}
+            <motion.div
+              variants={fadeInUp}
+              whileHover={{ y: -10, scale: 1.02 }}
+              className="bg-white p-8 rounded-2xl shadow-xl text-center group"
+            >
+              <div className="text-6xl mb-4">🌍</div>
+              <h3 className="text-2xl font-bold text-purple-700 mb-3 group-hover:text-purple-900 transition">Internacional</h3>
+              <p className="text-gray-600 mb-6">
+                Distribuimos nuestros suplementos a Europa, Asia, África y Sudamérica.
+              </p>
+              <Link to="/contact" className="inline-flex items-center gap-2 text-purple-600 font-semibold hover:text-purple-800 transition">
+                Más información <span>→</span>
+              </Link>
+            </motion.div>
+
+            {/* Tarjeta Direct */}
+            <motion.div
+              variants={fadeInUp}
+              whileHover={{ y: -10, scale: 1.02 }}
+              className="bg-white p-8 rounded-2xl shadow-xl text-center group"
+            >
+              <div className="text-6xl mb-4">📦</div>
+              <h3 className="text-2xl font-bold text-purple-700 mb-3 group-hover:text-purple-900 transition">Direct</h3>
+              <p className="text-gray-600 mb-6">
+                Venta directa desde nuestra planta en Perú. Envíos asegurados a tu negocio.
+              </p>
+              <Link to="/contact" className="inline-flex items-center gap-2 text-purple-600 font-semibold hover:text-purple-800 transition">
+                Más información <span>→</span>
+              </Link>
+            </motion.div>
+
+            {/* Tarjeta Perú */}
+            <motion.div
+              variants={fadeInUp}
+              whileHover={{ y: -10, scale: 1.02 }}
+              className="bg-white p-8 rounded-2xl shadow-xl text-center group"
+            >
+              <div className="text-6xl mb-4">🇵🇪</div>
+              <h3 className="text-2xl font-bold text-purple-700 mb-3 group-hover:text-purple-900 transition">Perú</h3>
+              <p className="text-gray-600 mb-6">
+                Nuestros arándanos nacen en los valles peruanos, con la mejor calidad del mundo.
+              </p>
+              <Link to="/contact" className="inline-flex items-center gap-2 text-purple-600 font-semibold hover:text-purple-800 transition">
+                Más información <span>→</span>
+              </Link>
+            </motion.div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Estadísticas con contadores animados */}
       <section className="py-16 bg-gradient-to-r from-purple-700 to-purple-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -224,6 +305,93 @@ function WelcomePage() {
                 <Counter from={0} to={15} duration={3} />
               </div>
               <div className="text-xl uppercase tracking-wider">Países con presencia</div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Sobre nosotros */}
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-col md:flex-row items-center gap-12">
+            <motion.div
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="md:w-1/2"
+            >
+              <h2 className="text-4xl md:text-5xl font-bold text-purple-800 mb-6">Sobre nosotros</h2>
+              <p className="text-xl font-semibold text-gray-800 mb-4">
+                Empresa peruana con proyección global.
+              </p>
+              <p className="text-gray-600 leading-relaxed mb-6">
+                Durante más de 10 años, nuestro principal objetivo ha sido crear experiencias de bienestar
+                en las mesas de todo el mundo. En BERRYALLIN combinamos tradición agrícola peruana con
+                innovación para llevar lo mejor de nuestros arándanos a cada rincón del planeta.
+              </p>
+              <Link
+                to="/about"
+                className="inline-block bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition transform hover:scale-105"
+              >
+                Más información
+              </Link>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="md:w-1/2"
+            >
+              <img
+                src="https://www.farmex.com.pe/blog/wp-content/uploads/2024/05/Arandanos-6-OPT.jpg"
+                alt="Campos de arándanos"
+                className="rounded-2xl shadow-2xl w-full h-auto object-cover"
+              />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Impacto social */}
+      <section className="py-20 bg-purple-50">
+        <div className="container mx-auto px-4">
+          <div className="flex flex-col md:flex-row-reverse items-center gap-12">
+            <motion.div
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="md:w-1/2"
+            >
+              <h2 className="text-4xl md:text-5xl font-bold text-purple-800 mb-6">Impacto social</h2>
+              <p className="text-xl font-semibold text-gray-800 mb-4">
+                Comprometidos con el desarrollo sostenible.
+              </p>
+              <p className="text-gray-600 leading-relaxed mb-6">
+                Apoyamos a más de 200 familias agricultoras en la sierra peruana, promovemos la educación
+                y reforestamos áreas degradadas. Cada compra contribuye a un futuro mejor.
+              </p>
+              <Link
+                to="/impact"
+                className="inline-block bg-purple-600 text-white px-6 py-3 rounded-lg hover:bg-purple-700 transition transform hover:scale-105"
+              >
+                Más información
+              </Link>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="md:w-1/2"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800"
+                alt="Comunidad agrícola"
+                className="rounded-2xl shadow-2xl w-full h-auto object-cover"
+              />
             </motion.div>
           </div>
         </div>

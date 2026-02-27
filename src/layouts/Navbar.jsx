@@ -83,16 +83,6 @@ function Navbar() {
             >
               Contacto
             </Link>
-            <Link
-              to="/vanguard"
-              className={`transition ${
-                isActive('/vanguard')
-                  ? 'text-purple-700 font-semibold border-b-2 border-purple-700'
-                  : 'text-gray-700 hover:text-purple-600'
-              }`}
-            >
-              Vanguard
-            </Link>
           </div>
 
           {/* Botón menú móvil */}
@@ -175,17 +165,7 @@ function Navbar() {
               >
                 Contacto
               </Link>
-              <Link
-                to="/vanguard"
-                onClick={closeMenu}
-                className={`py-3 px-4 transition ${
-                  isActive('/vanguard')
-                    ? 'bg-purple-100 text-purple-700 font-medium'
-                    : 'text-gray-700 hover:bg-purple-50 hover:text-purple-600'
-                }`}
-              >
-                Vanguard
-              </Link>
+              
             </div>
           </div>
         )}
